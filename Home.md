@@ -18,17 +18,6 @@
 
 ✨ Цель промежуточного этапа работы — разработать концептуально-методологическую модель управления пространством данных, описывающих состояния электрооборудования, для задачи интеллектуальной диагностики неисправностей.
 
-## :computer: Технологии в проекте
-
-:small_blue_diamond: Python  
-:small_blue_diamond: Neo4j  
-:small_blue_diamond: Django  
-:small_blue_diamond: Django REST Framework  
-:small_blue_diamond: Docker  
-:small_blue_diamond: Continuous Integration  
-:small_blue_diamond: Continuous Deployment  
-:small_blue_diamond: Telegram notification message  
-
 
 ## :bust_in_silhouette: Авторы проекта 
 ### :small_orange_diamond:Руководитель проекта - Светлана  Петрова _(Svetlana Yu. Petrova)_
